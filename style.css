@@ -1,0 +1,76 @@
+:root {
+  --bg: #f5f7fb;
+  --ink: #1c2330;
+  --muted: #5a6678;
+  --accent: #1f7bff;
+  --card: #ffffff;
+  --line: #cad6e3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Instrument Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 10% 16%, #fff, transparent 35%), radial-gradient(circle at 87% 85%, #e0e9f7, transparent 34%), var(--bg);
+}
+.layout {
+  width: min(1140px, 95vw);
+  margin: 1rem auto;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 340px 1fr;
+}
+.panel {
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 1rem;
+}
+.tag { margin: 0; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.74rem; color: var(--muted); }
+h1 { margin: 0.2rem 0 0.45rem; }
+p { color: var(--muted); }
+label { display: block; margin: 0.68rem 0; font-weight: 600; }
+input, select {
+  width: 100%;
+  margin-top: 0.33rem;
+  border: 1px solid #c3cfdd;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+input[type="color"] { height: 44px; padding: 0.2rem; }
+.buttons { display: flex; gap: 0.6rem; }
+button {
+  border: 1px solid #b5c4d8;
+  background: #f8fbff;
+  border-radius: 8px;
+  padding: 0.44rem 0.66rem;
+  cursor: pointer;
+}
+.preview-wrap {
+  display: grid;
+  place-items: center;
+  min-height: 540px;
+  background: linear-gradient(135deg, color-mix(in hsl, var(--bg), #fff 30%), color-mix(in hsl, var(--accent), white 80%));
+}
+.card {
+  width: min(560px, 88%);
+  padding: 1.2rem;
+  border: 1px solid color-mix(in hsl, var(--ink), #fff 75%);
+  border-radius: 16px;
+  background: color-mix(in hsl, var(--bg), #fff 70%);
+  box-shadow: 0 22px 46px color-mix(in hsl, var(--accent), #000 85%);
+}
+.card h2 { margin: 0.25rem 0 0.5rem; font-size: clamp(1.5rem, 3vw, 2.4rem); color: var(--ink); }
+.card .role { color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.76rem; margin: 0; }
+.card .bio { color: color-mix(in hsl, var(--ink), #fff 35%); margin: 0; }
+.card ul { margin: 0.8rem 0; padding-left: 1rem; color: color-mix(in hsl, var(--ink), #fff 20%); }
+.card a {
+  display: inline-block;
+  color: var(--accent);
+  text-decoration: none;
+  border: 1px solid color-mix(in hsl, var(--accent), #fff 50%);
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+}
+@media (max-width: 940px) { .layout { grid-template-columns: 1fr; } }

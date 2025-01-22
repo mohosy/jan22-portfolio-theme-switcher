@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Theme Switcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel controls">
+      <p class="tag">January 22, 2025</p>
+      <h1>Portfolio Theme Switcher</h1>
+      <p>Prototype different visual identities for a portfolio card in one click.</p>
+
+      <label>
+        Theme Preset
+        <select id="preset">
+          <option value="editorial">Editorial</option>
+          <option value="retro">Retro Grid</option>
+          <option value="clean">Clean Tech</option>
+          <option value="film">Film Noir</option>
+        </select>
+      </label>
+
+      <label>Accent <input id="accent" type="color" value="#1f7bff" /></label>
+      <label>Background <input id="bg" type="color" value="#f5f7fb" /></label>
+      <label>Text <input id="ink" type="color" value="#1c2330" /></label>
+
+      <div class="buttons">
+        <button id="apply">Apply</button>
+        <button id="random">Random Theme</button>
+      </div>
+    </section>
+
+    <section class="panel preview-wrap">
+      <article id="card" class="card">
+        <p class="role">Frontend Engineer</p>
+        <h2>Mona Hosy</h2>
+        <p class="bio">I design and ship interactive web products focused on speed, clarity, and delightful details.</p>
+        <ul>
+          <li>3D Canvas UI Experiments</li>
+          <li>Workflow Automation Tools</li>
+          <li>Design Systems for SaaS</li>
+        </ul>
+        <a href="#" aria-label="view work">View Work</a>
+      </article>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
